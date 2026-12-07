@@ -25,6 +25,7 @@ git clone --depth=1 https://github.com/gdy666/luci-app-lucky.git package/lucky
 #git clone --depth=1 https://github.com/xiaorouji/openwrt-passwall package/openwrt-passwall
 #git clone --depth=1 https://github.com/kenzok8/small package/small
 git clone --depth=1 https://github.com/vernesong/OpenClash package/luci-app-openclash
+git clone --depth=1 https://github.com/nikkinikki-org/OpenWrt-nikki
 
 # Remove packages
 # 删除lean库中的插件，使用自定义源中的包。
